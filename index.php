@@ -1192,6 +1192,10 @@ button { cursor: pointer; }
             <a class="nav-link" href="index.php#new-post">
                 <span class="nav-icon">＋</span> Create post
             </a>
+
+            <a href="analytics.php" class="nav-item">
+                📊 Database Analytics
+            </a>
         </nav>
 
         <div class="sidebar-spacer"></div>
